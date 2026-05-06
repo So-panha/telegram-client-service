@@ -1,0 +1,206 @@
+2026-05-01 01:16:44,294 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:16:44,333 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:16:51,383 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:16:56,165 - INFO - VOIP: Setup for 790050008 (Ports 5054, 5055)
+2026-05-01 01:17:19,134 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:17:19,173 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:17:23,076 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:17:23,077 - ERROR - VOIP: Request error: cannot access local variable 'asyncio' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 345, in request_telegram_call
+    p_out, p_in = await setup_audio_relays(chat_id)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 285, in setup_audio_relays
+    asyncio.create_task(cleanup_voip())
+    ^^^^^^^
+UnboundLocalError: cannot access local variable 'asyncio' where it is not associated with a value
+
+2026-05-01 01:17:53,785 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:17:53,823 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:17:58,530 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:17:58,539 - INFO - VOIP: Aggressive cleanup...
+2026-05-01 01:18:01,235 - INFO - Got difference for account updates
+2026-05-01 01:20:47,129 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:20:47,167 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:20:54,138 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:20:54,146 - INFO - VOIP: Aggressive cleanup...
+2026-05-01 01:23:29,034 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:23:29,070 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:23:43,273 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:23:43,281 - INFO - VOIP: Aggressive cleanup...
+2026-05-01 01:23:45,413 - INFO - Got difference for account updates
+2026-05-01 01:24:58,885 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:24:58,923 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:25:04,461 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:25:04,471 - INFO - VOIP: Aggressive cleanup...
+2026-05-01 01:25:06,063 - INFO - Got difference for account updates
+2026-05-01 01:27:11,506 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:27:11,543 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:27:16,295 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:27:16,303 - INFO - VOIP: Aggressive cleanup...
+2026-05-01 01:27:16,312 - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-35' coro=<start_socket_relay() done, defined at C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py:336> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 350, in start_socket_relay
+    loop.add_reader(sock.fileno(), on_data)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 585, in add_reader
+    raise NotImplementedError
+NotImplementedError
+2026-05-01 01:27:18,113 - INFO - Got difference for account updates
+2026-05-01 01:28:03,818 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:28:03,855 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:28:13,913 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:28:13,914 - ERROR - VOIP: Request error: cannot access local variable 'asyncio' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 345, in request_telegram_call
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 285, in setup_audio_relays
+UnboundLocalError: cannot access local variable 'asyncio' where it is not associated with a value
+
+2026-05-01 01:28:25,969 - INFO - VOIP: Setup for 790050008 (Ports 5054, 5055)
+2026-05-01 01:28:25,970 - ERROR - VOIP: Request error: cannot access local variable 'asyncio' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 345, in request_telegram_call
+    data, _ = sock.recvfrom(65536)
+              ~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 285, in setup_audio_relays
+UnboundLocalError: cannot access local variable 'asyncio' where it is not associated with a value
+
+2026-05-01 01:29:37,364 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:29:37,402 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:29:41,887 - INFO - VOIP: Setup for 790050008 (Ports 5052, 5053)
+2026-05-01 01:29:41,894 - INFO - VOIP: Aggressive cleanup...
+2026-05-01 01:29:41,903 - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-35' coro=<start_socket_relay() done, defined at C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py:336> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 350, in start_socket_relay
+    loop.add_reader(sock.fileno(), on_data)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 585, in add_reader
+    raise NotImplementedError
+NotImplementedError
+2026-05-01 01:29:44,095 - INFO - Got difference for account updates
+2026-05-01 01:32:28,602 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:32:28,638 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:32:33,603 - ERROR - VOIP: Request error: name 'setup_audio_relays' is not defined
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 301, in request_telegram_call
+    out_r, in_w = await setup_audio_relays(chat_id)
+                        ^^^^^^^^^^^^^^^^^^
+NameError: name 'setup_audio_relays' is not defined
+
+2026-05-01 01:33:05,841 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:33:05,878 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:35:39,196 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:35:39,234 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:35:39,811 - INFO - Telegram Client and VoIP Engine Started!
+2026-05-01 01:35:44,715 - INFO - VOIP: Cleaning up...
+2026-05-01 01:37:10,791 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:37:10,828 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:37:11,919 - INFO - Telegram Client Started!
+2026-05-01 01:37:17,842 - INFO - Got difference for account updates
+2026-05-01 01:38:58,180 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:38:58,220 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:38:58,778 - INFO - Telegram Client Started!
+2026-05-01 01:39:04,688 - INFO - Got difference for account updates
+2026-05-01 01:40:07,316 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:40:07,354 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:40:07,880 - INFO - Telegram Client Started!
+2026-05-01 01:40:14,762 - INFO - Got difference for account updates
+2026-05-01 01:43:48,407 - INFO - Connecting to 91.108.56.147:443/TcpFull...
+2026-05-01 01:43:48,444 - INFO - Connection to 91.108.56.147:443/TcpFull complete!
+2026-05-01 01:43:49,504 - INFO - Telegram Client Started!
+2026-05-01 01:44:02,901 - ERROR - Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 141, in request_telegram_call
+    await pytgcalls_app.record(target_id, RecordStream(f"udp://127.0.0.1:{p_in}"))
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\statictypes.py", line 96, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\mtproto_required.py", line 23, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\methods\stream\record.py", line 35, in record
+    await self.play(chat_id, config=config)
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\statictypes.py", line 96, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\mtproto_required.py", line 23, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\mutex.py", line 12, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\methods\stream\play.py", line 81, in play
+    await self._connect_call(
+    ...<4 lines>...
+    )
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\methods\internal\connect_call.py", line 97, in _connect_call
+    result: RawCallUpdate = await asyncio.wait_for(
+                            ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\tasks.py", line 488, in wait_for
+    return await fut
+           ^^^^^^^^^
+pytgcalls.exceptions.CallBusy: The user 790050008 is busy
+
+2026-05-01 01:44:30,396 - ERROR - Traceback (most recent call last):
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\tasks.py", line 488, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\subprocess.py", line 201, in communicate
+    stdin, stdout, stderr = await tasks.gather(stdin, stdout, stderr)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\subprocess.py", line 181, in _read_stream
+    output = await stream.read()
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 723, in read
+    block = await self.read(self._limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 730, in read
+    await self._wait_for_data('read')
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 539, in _wait_for_data
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SOPANHA\Desktop\Telegram-demo\backend\telegram_client.py", line 151, in request_telegram_call
+    await pytgcalls_app.play(target_id, MediaStream(f"udp://127.0.0.1:{p_out}"))
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\statictypes.py", line 96, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\mtproto_required.py", line 23, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\mutex.py", line 12, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\methods\stream\play.py", line 41, in play
+    media_description = await StreamParams.get_stream_params(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        stream,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\methods\utilities\stream_params.py", line 27, in get_stream_params
+    await stream.check_stream()
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\types\stream\media_stream.py", line 218, in check_stream
+    await check_stream(
+    ...<5 lines>...
+    )
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pytgcalls\ffmpeg.py", line 52, in check_stream
+    stdout, stderr = await asyncio.wait_for(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\tasks.py", line 487, in wait_for
+    async with timeouts.timeout(timeout):
+               ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\SOPANHA\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\timeouts.py", line 114, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
